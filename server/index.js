@@ -1,3 +1,5 @@
+// Server entry: a node:http server with /health and (outside production) the static client, plus the
+// socket.io server. Game logic lives in rooms.js, socket.js and game/. createAppServer() is also what tests start.
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, join, normalize, sep } from 'node:path';

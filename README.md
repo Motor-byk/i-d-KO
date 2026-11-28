@@ -54,7 +54,7 @@ Bots play like ordinary players and leave when the match is decided. You start t
 | `scripts/bots.js` | Fills a room with bot players for load and network testing |
 | `test/` | `node --test` suites |
 
-`PLAN.md` has the full design and a progress log.
+`PLAN.md` has the full design and a progress log. Socket events and error codes are in [docs/API.md](docs/API.md).
 
 ## Deploy (Render, free tier)
 

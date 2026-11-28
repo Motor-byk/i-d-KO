@@ -1,3 +1,5 @@
+// Client entry: owns the socket and swaps screens (home, lobby, match, results) as the room state changes.
+// Also handles rejoin after a dropped link and the server-restarting warning.
 import { connect, call, wakeServer, keepAwake, session } from './connection.js';
 import { h, errorText, logo } from './ui/dom.js';
 import { homeScreen } from './ui/home.js';

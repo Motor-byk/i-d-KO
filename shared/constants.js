@@ -213,7 +213,7 @@ export const BUTTONS = {
   HEAVY: 2,
   DASH: 4,
   PARRY: 8,
-  SPIN: 16, // the light button with no aim (touch), or Q
+  SPIN: 16, // the light button with no aim (touch), or X
 };
 export const BUTTON_MASK = 31;
 

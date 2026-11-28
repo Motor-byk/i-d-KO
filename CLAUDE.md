@@ -46,6 +46,7 @@ node scripts/bots.js <code> <count>   # fills a room with bots (flags in the fil
 ## Workflow the user wants
 - Build in small steps with one atomic commit each (`feat:`, `fix:`, `refactor:`, `chore:`). Don't push unless asked.
 - Commit to the current branch, including `main`. Only create a branch when the user asks for one, whether for a small change or a milestone. Don't merge into `main` unless asked.
+- Tests come first: before writing code for a feature or behavior fix, run the `test-writer` agent to write or update the tests, then write code until they pass. Don't edit `test/` yourself to make code pass. If a test looks wrong, rerun `test-writer` with the reason, or ask the user. Doc-only and chore changes skip this.
 - After each major milestone, stop and run the review subagents in `.claude/agents/` in parallel over the milestone's diff: `simplify`, `bug-check`, `networking` (when the network changed) and `game-tester` (when gameplay changed). Apply the verified simplify/bug/networking findings as separate commits; summarize the game tester's suggestions for the user without applying them, since they're design calls. Small follow-ups skip the review.
 - `PLAN.md` holds the full design and its **Progress** section. All planned milestones are built, so new work is user requests and fixes. Give each one a Progress entry saying what changed, what was checked and what wasn't.
 - Before changing behavior that looks wrong, search Progress for "kept on purpose" and "user decision". Its open decisions are the user's call.
